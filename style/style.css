@@ -1,0 +1,242 @@
+/* ========================= */
+/* ========== RESET ========= */
+/* ========================= */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+}
+
+
+/* ========================= */
+/* ===== SIDEBAR / NAV ===== */
+/* ========================= */
+
+.navigation-home {
+  background-color: #0052B4;
+  height: 100vh;
+  width: 20%;
+  border-right: 4px solid #60a8ff;
+  box-shadow: 7px 0 20px #0468ffcb;
+  z-index: 4;
+}
+
+.navigation-header img {
+  width: 30px;
+}
+
+.line {
+  display: block;
+  margin: auto;
+  margin-top: 40px;
+  width: 65%;
+  height: 6px;
+  background-color: #60a8ff;
+  border-radius: 40px;
+}
+
+.navigation-links a {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.active {
+  background: linear-gradient(135deg, #ffffff4a, #60a8ff);
+  padding-left: 10px;
+}
+
+.active:hover {
+  transition: all 6s linear;
+  box-shadow: 0px 0px 30px #4457ad;
+  background: linear-gradient(135deg, #ffffff0e, #3774bedb);
+}
+
+
+/* ========================= */
+/* ========= SEARCH ========= */
+/* ========================= */
+/* From Uiverse.io - styled input */
+
+.form {
+  --timing: 0.3s;
+  --width-of-input: 100%;
+  --height-of-input: 60px;
+  --border-height: 3px;
+  --input-bg: #0052B4;
+  --border-color: #25f0ff;
+  --border-radius: 35px;
+  --after-border-radius: 10px;
+
+  position: relative;
+  width: var(--width-of-input);
+  height: var(--height-of-input);
+  display: flex;
+  align-items: center;
+  padding-inline: 0.8em;
+  border-radius: var(--border-radius);
+  transition: border-radius 0.5s ease;
+  background: var(--input-bg);
+  box-shadow: 0px 0px 30px #1a65c0b5;
+}
+
+.form button {
+  border: none;
+  background: none;
+  color: #8b8ba7;
+}
+
+.input {
+  font-size: 0.9rem;
+  background-color: transparent;
+  width: 100%;
+  height: 100%;
+  padding-inline: 0.5em;
+  padding-block: 0.7em;
+  border: none;
+}
+
+.form:before {
+  content: "";
+  position: absolute;
+  background: var(--border-color);
+  transform: scaleX(0);
+  transform-origin: center;
+  width: 100%;
+  height: var(--border-height);
+  left: 0;
+  bottom: 0;
+  border-radius: 1px;
+  transition: transform var(--timing) ease;
+}
+
+.form:focus-within {
+  border-radius: var(--after-border-radius);
+}
+
+.form:focus-within:before {
+  transform: scale(1);
+}
+
+input:focus {
+  outline: none;
+}
+
+.reset {
+  border: none;
+  background: none;
+  opacity: 0;
+  visibility: hidden;
+}
+
+input:not(:placeholder-shown)~.reset {
+  opacity: 1;
+  visibility: visible;
+}
+
+.form svg {
+  width: fit-content;
+}
+
+
+/* ========================= */
+/* ===== MAIN CONTAINER ===== */
+/* ========================= */
+
+.home-main {
+  max-height: 100vh;
+  width: 80%;
+  background: #f2f2f2;
+  overflow-y: scroll;
+}
+
+
+/* ========================= */
+/* ======= RESPONSIVE ======= */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .home-main {
+    width: 100%;
+    border: none;
+  }
+
+  .home-welcome {
+    margin-bottom: 50px;
+  }
+
+  .home-welcome img {
+    width: 100% !important;
+    margin-bottom: -15px;
+  }
+
+  .total-std {
+    width: 100% !important;
+    margin: 20px 0 !important;
+    padding: 10px 0;
+  }
+
+  .new-std {
+    padding: 10px 0 !important;
+  }
+}
+
+
+/* ========================= */
+/* ======= HOME CARDS ====== */
+/* ========================= */
+
+.home-welcome {
+  border-radius: 25px;
+  padding: 30px 0 1px 30px;
+  box-shadow: 0px 10px 30px #0052B4;
+}
+
+.home-card {
+  width: 47%;
+  margin-top: 50px;
+  height: 250px;
+  background-color: #0052B4;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px #0052B4;
+}
+
+.mid-content {
+  height: fit-content;
+  margin-top: -30px;
+}
+
+.home-card p {
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 35px;
+  letter-spacing: 2px;
+}
+
+.new-std {
+  background-color: #0052B4;
+  border-radius: 25px;
+  padding: 30px 0 1px 30px;
+  box-shadow: 0px 10px 30px #0052B4;
+  margin-top: 20px;
+}
+
+.table {
+  border-radius: 30px;
+}
+
+
+/* ========================= */
+/* ========= ADD FORM ======= */
+/* ========================= */
+
+.add-form {
+  background-color: #0052B4;
+  padding: 20px;
+  border-radius: 30px;
+}

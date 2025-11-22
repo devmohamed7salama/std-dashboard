@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- start google font library  -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Story+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- end google font library  -->
+
+    <!-- BOOTSTRAB -->
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+
+    <!-- MDB BOOTSTRAB -->
+    <!-- <link rel="stylesheet" href="style/mdb.min.css"> -->
+
+    <!-- fontawsem -->
+    <link rel="stylesheet" href="style/all.min.css">
+
+    <!-- animate -->
+    <link rel="stylesheet" href="style/animate.min.css">
+
+    <!-- wow  -->
+    <link rel="stylesheet" href="style/wow.min.css">
+
+    <!-- style -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+    <!-- sart navigatin  -->
+
+    <aside class="navigation-home d-none d-md-block pt-5">
+
+        <div class="navigation-header w-100 d-flex align-items-center justify-content-around">
+            <img src="img/logo.png" alt="">
+            <h6 class="text-light font-weight-bold mt-2"> student mangment system</h6>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- links  -->
+        <div
+            class="h-50 mt-2 navigation-links d-flex flex-column pl-3 justify-content-around align-items-center text-light">
+
+            <div class="home-link  d-flex align-items-center active w-100">
+                <h1 class="fa fa-home mr-3" style="font-size: 25px;" aria-hidden="true"></h1>
+                <a href="index.html" class=" text-light text-decoration-none mt-1">Home</a>
+            </div>
+
+            <div class="home-link d-flex align-items-center    w-100">
+                <h1 class="fa fa-graduation-cap mr-3" style="font-size: 25px;" aria-hidden="true"></h1>
+                <a href="students.html" class=" text-light text-decoration-none mt-1 ">Students</a>
+            </div>
+
+            <div class="home-link d-flex align-items-center    w-100">
+                <h1 class="fas fa-user-edit mr-3" style="font-size: 25px;" aria-hidden="true"></h1>
+                <a href="add.html" class=" text-light text-decoration-none mt-1 ">Add new Student</a>
+            </div>
+
+        </div>
+
+        <div class="line"></div>
+
+        <h6 class="text-center text-light mt-5">Mr. Mohamed Salama </h6>
+
+
+    </aside>
+
+
+    <!-- end navigatin  -->
+
+
+    <!-- start dashboard content -->
+
+    <main class="home-main border-0">
+
+        <!-- header -->
+        <header class="main-header d-flex mx-auto  w-75 justify-content-center   mt-4 px-5">
+
+            <!-- From Uiverse.io by satyamchaudharydev -->
+            <form class="form search-bar ">
+                <button>
+                    <svg width="17" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+                        aria-labelledby="search">
+                        <path d="M7.667 12.667A5.333 5.333 0 107.667 2a5.333 5.333 0 000 10.667zM14.334 14l-2.9-2.9"
+                            stroke="currentColor" stroke-width="1.333" stroke-linecap="round" stroke-linejoin="round">
+                        </path>
+                    </svg>
+                </button>
+                <input class="input" placeholder="Search name , seat No. ..." required="" type="text">
+                <button class="reset" type="reset">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </form>
+
+        </header>
+
+        <!-- content  -->
+        <div class="dash-home w-75 h-75 mx-auto mt-4">
+
+            <!-- welcome  -->
+            <div
+                class="home-welcome d-flex flex-column p-sm-3 p-3 flex-md-row bg-danger justify-content-between text-light">
+                <div>
+
+                    <h3 class="text-md-left text-center">Welcome back , <br class="d-md-none d-block"> Mr. mohamed</h3>
+                    <br class="d-none d-md-block">
+                    <div class="line mt-3 d-block d-md-none"></div>
+                    <p class="text-md-left text-center mt-3">You have 27 new student added to your dashboard. Please
+                        reach
+                        out to the <br class="d-none d-md-block"> Head Teacher if you
+                        want them excluded from your dashboard.</p>
+
+                </div>
+                <img src="img/Teacher and student.png" class="w-25" alt="">
+            </div>
+
+            <!-- mid cards  -->
+            <div class="d-flex justify-content-between flex-column flex-md-row align-items-center mid-content">
+
+                <div class="total-std home-card text-light">
+
+                    <div class="card-heading d-flex justify-content-center pt-3 ">
+
+                        <h1 class="fa fa-graduation-cap mr-2" style="font-size: 25px;" aria-hidden="true"></h1>
+                        <h4>Total students</h4>
+
+                    </div>
+                    <div class="line m-0 mt-1 mx-auto  p-0"></div>
+                    <div class="h-75 w-100 d-flex flex-column justify-content-center align-items-center">
+                        <h1>50</h1>
+                        <h6>student</h6>
+                    </div>
+
+                </div>
+
+                <div class="total-std home-card text-light">
+                    <div class="card-heading d-flex justify-content-center pt-3 ">
+
+                        <h1 class="fa fa-graduation-cap mr-2" style="font-size: 25px;" aria-hidden="true"></h1>
+                        <h4>Students at each Level</h4>
+
+                    </div>
+
+                    <div class="line m-0 mt-1 mx-auto  p-0"></div>
+
+                    <div class="h-75 w-100 d-flex flex-column justify-content-center align-items-center">
+                        <p>
+                            Level 1 :: 32 Student <br>
+                            Level 2 :: 53 Student <br>
+                            Level 3 :: 24 Student
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="new-std home-card w-100 text-light">
+
+                <div class="card-heading d-flex justify-content-center  pt-3 ">
+
+                    <h1 class="fa fa-graduation-cap mr-2" style="font-size: 25px;" aria-hidden="true"></h1>
+                    <h4>Last added student</h4>
+
+                </div>
+
+
+                <div class="line m-0 mt-1 mx-auto   p-0"></div>
+
+                <div class="h-75 w-100 d-flex flex-column justify-content-center align-items-center">
+                    <p>
+                        Name : Mohamed sultan <br>
+                        Level : 3 <br>
+                        Seat No. : 110
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-2">
+                <p class="text-light">.</p>
+            </div>
+
+
+
+
+
+
+
+        </div>
+
+
+    </main>
+
+    <!-- end dashboard content -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- jquery -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrab -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- mdb bootstrab -->
+    <script src="js/mdb.min.js"></script>
+    <!-- fontawsome -->
+    <script src="js/all.min.js"></script>
+    <!-- wow animation -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- main -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
